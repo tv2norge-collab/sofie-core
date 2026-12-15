@@ -1396,7 +1396,7 @@ __metadata:
   dependencies:
     "@mos-connection/model": "npm:^5.0.0-alpha.0"
     kairos-lib: "npm:^0.2.3"
-    timeline-state-resolver-types: "npm:10.0.0-nightly-release-26-03-20260512-114931-33726d7a.0"
+    timeline-state-resolver-types: "npm:10.0.0-nightly-release-26-03-20261214-204003-dcae72d3.0"
     tslib: "npm:^2.8.1"
     type-fest: "npm:^4.41.0"
   languageName: node
@@ -9873,13 +9873,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"timeline-state-resolver-types@npm:10.0.0-nightly-release-26-03-20260512-114931-33726d7a.0":
-  version: 10.0.0-nightly-release-26-03-20260512-114931-33726d7a.0
-  resolution: "timeline-state-resolver-types@npm:10.0.0-nightly-release-26-03-20260512-114931-33726d7a.0"
+"timeline-state-resolver-types@npm:10.0.0-nightly-release-26-03-20261214-204003-dcae72d3.0":
+  version: 10.0.0-nightly-release-26-03-20261214-204003-dcae72d3.0
+  resolution: "timeline-state-resolver-types@npm:10.0.0-nightly-release-26-03-20261214-204003-dcae72d3.0"
   dependencies:
     kairos-lib: "npm:1.0.0"
     tslib: "npm:^2.8.1"
-  checksum: 10/fba1874e58fc512c166cc8d658fcacf52adb203d148f677a9fb41ec683712dc36cc741e49970be599ca385c83a56634194ce6a8d5b12cee82331c2e0d914f45c
+  checksum: 10/65e15b0a9e0d395259620258c1d84aea42f9594e66ac53eaf549ca6a241fe93db3b749c7155ee897369d1438bce9be522050cb7a6829678bb3282de0254e6bfb
   languageName: node
   linkType: hard
 

@@ -7183,7 +7183,7 @@ __metadata:
   dependencies:
     "@mos-connection/model": "npm:^5.0.0-alpha.0"
     kairos-lib: "npm:^0.2.3"
-    timeline-state-resolver-types: "npm:10.0.0-nightly-release-26-03-20260512-114931-33726d7a.0"
+    timeline-state-resolver-types: "npm:10.0.0-nightly-release-26-03-20261214-204003-dcae72d3.0"
     tslib: "npm:^2.8.1"
     type-fest: "npm:^4.41.0"
   languageName: unknown
@@ -23778,7 +23778,7 @@ asn1@evs-broadcast/node-asn1:
     "@sofie-automation/shared-lib": "npm:26.3.0-2"
     debug: "npm:^4.4.3"
     influx: "npm:^5.12.0"
-    timeline-state-resolver: "npm:10.0.0-nightly-release-26-03-20260512-114931-33726d7a.0"
+    timeline-state-resolver: "npm:10.0.0-nightly-release-26-03-20261214-204003-dcae72d3.0"
     tslib: "npm:^2.8.1"
     underscore: "npm:^1.13.7"
     winston: "npm:^3.19.0"
@@ -28620,30 +28620,30 @@ asn1@evs-broadcast/node-asn1:
   languageName: node
   linkType: hard
 
-"timeline-state-resolver-api@npm:10.0.0-nightly-release-26-03-20260512-114931-33726d7a.0":
-  version: 10.0.0-nightly-release-26-03-20260512-114931-33726d7a.0
-  resolution: "timeline-state-resolver-api@npm:10.0.0-nightly-release-26-03-20260512-114931-33726d7a.0"
+"timeline-state-resolver-api@npm:10.0.0-nightly-release-26-03-20261214-204003-dcae72d3.0":
+  version: 10.0.0-nightly-release-26-03-20261214-204003-dcae72d3.0
+  resolution: "timeline-state-resolver-api@npm:10.0.0-nightly-release-26-03-20261214-204003-dcae72d3.0"
   dependencies:
     tslib: "npm:^2.8.1"
   peerDependencies:
     timeline-state-resolver-types: 10.0.0-release53
-  checksum: 10/9f65cd15e6ae334dc8af18dca11b74674be1a70a51f7e6662985a5f4f964a4c3c683cddfa4be300b9adb214da5c5f4dbdb45f87e81f9ac0542bdd0c3f8d1feb4
+  checksum: 10/ccf79ad3d16ee4adee3e698003bba1b145726626147cf06a6d471188413653ba6f327204c8c34bb380221440cae3a48021f723b358ed7b847a187c202b5c2690
   languageName: node
   linkType: hard
 
-"timeline-state-resolver-types@npm:10.0.0-nightly-release-26-03-20260512-114931-33726d7a.0":
-  version: 10.0.0-nightly-release-26-03-20260512-114931-33726d7a.0
-  resolution: "timeline-state-resolver-types@npm:10.0.0-nightly-release-26-03-20260512-114931-33726d7a.0"
+"timeline-state-resolver-types@npm:10.0.0-nightly-release-26-03-20261214-204003-dcae72d3.0":
+  version: 10.0.0-nightly-release-26-03-20261214-204003-dcae72d3.0
+  resolution: "timeline-state-resolver-types@npm:10.0.0-nightly-release-26-03-20261214-204003-dcae72d3.0"
   dependencies:
     kairos-lib: "npm:1.0.0"
     tslib: "npm:^2.8.1"
-  checksum: 10/fba1874e58fc512c166cc8d658fcacf52adb203d148f677a9fb41ec683712dc36cc741e49970be599ca385c83a56634194ce6a8d5b12cee82331c2e0d914f45c
+  checksum: 10/65e15b0a9e0d395259620258c1d84aea42f9594e66ac53eaf549ca6a241fe93db3b749c7155ee897369d1438bce9be522050cb7a6829678bb3282de0254e6bfb
   languageName: node
   linkType: hard
 
-"timeline-state-resolver@npm:10.0.0-nightly-release-26-03-20260512-114931-33726d7a.0":
-  version: 10.0.0-nightly-release-26-03-20260512-114931-33726d7a.0
-  resolution: "timeline-state-resolver@npm:10.0.0-nightly-release-26-03-20260512-114931-33726d7a.0"
+"timeline-state-resolver@npm:10.0.0-nightly-release-26-03-20261214-204003-dcae72d3.0":
+  version: 10.0.0-nightly-release-26-03-20261214-204003-dcae72d3.0
+  resolution: "timeline-state-resolver@npm:10.0.0-nightly-release-26-03-20261214-204003-dcae72d3.0"
   dependencies:
     "@tv2media/v-connection": "npm:^7.3.4"
     atem-connection: "npm:3.7.0"
@@ -28668,8 +28668,8 @@ asn1@evs-broadcast/node-asn1:
     sprintf-js: "npm:^1.1.3"
     superfly-timeline: "npm:^9.2.0"
     threadedclass: "npm:^1.4.0"
-    timeline-state-resolver-api: "npm:10.0.0-nightly-release-26-03-20260512-114931-33726d7a.0"
-    timeline-state-resolver-types: "npm:10.0.0-nightly-release-26-03-20260512-114931-33726d7a.0"
+    timeline-state-resolver-api: "npm:10.0.0-nightly-release-26-03-20261214-204003-dcae72d3.0"
+    timeline-state-resolver-types: "npm:10.0.0-nightly-release-26-03-20261214-204003-dcae72d3.0"
     tslib: "npm:^2.8.1"
     tv-automation-quantel-gateway-client: "npm:^3.1.7"
     type-fest: "npm:^3.13.1"
@@ -28677,7 +28677,7 @@ asn1@evs-broadcast/node-asn1:
     utf-8-validate: "npm:^6.0.6"
     ws: "npm:^8.19.0"
     xml-js: "npm:^1.6.11"
-  checksum: 10/70f4049bfb993b3cd364b6bb9c6bda0fdacf3d5a7074a7c3fe7504c24ec85e763cd4b5b966a4241e17932fc18e82526e9d0472e536225abff11e9c8169083434
+  checksum: 10/f30697d9b3ae288b41f6ed191ebe18b18059c83241d1ae6754f71aa66a452c214daf3994fdf3b1f55f85a1510fc335d5485f2b0508b3320b9de99e01fe89943e
   languageName: node
   linkType: hard
 
